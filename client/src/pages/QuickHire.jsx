@@ -182,25 +182,29 @@ function QuickHire() {
                     View Profile
                   </Link>
                   <button 
-                    onClick={() => {
-                      if (!user) {
-                        navigate('?auth=login');
-                      } else {
-                        dispatch(addNotification({
-                          title: 'Hire Request Sent!',
-                          message: `Your request to hire ${prof.name} has been sent successfully. They will review it shortly.`,
-                          type: 'success',
-                          icon: 'briefcase'
-                        }));
-                      }
-                    }}
-                    className="w-full sm:w-32 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold py-2.5 px-4 rounded-xl text-center shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5 transition-all duration-300 relative overflow-hidden group/btn"
-                  >
-                    <span className="relative z-10 flex items-center justify-center gap-2">
-                       Hire Now
-                       <svg className="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </span>
-                  </button>
+  onClick={() => {
+    if (!user) {
+      navigate('?auth=login');
+    } else {
+      dispatch(addNotification({
+        title: 'Hire Request Sent!',
+        message: `Your request to hire ${prof.name} has been sent successfully. They will review it shortly.`,
+        type: 'success',
+        icon: 'briefcase'
+      }));
+
+      alert(`Your request to hire ${prof.name} has been sent successfully.`);
+    }
+  }}
+  className="w-full sm:w-32 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold py-2.5 px-4 rounded-xl text-center shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5 transition-all duration-300 relative overflow-hidden group/btn"
+>
+  <span className="relative z-10 flex items-center justify-center gap-2">
+    Hire Now
+    <svg className="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+    </svg>
+  </span>
+</button>
                 </div>
 
               </div>
