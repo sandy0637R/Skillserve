@@ -21,7 +21,7 @@ function QuickHire() {
   useEffect(() => {
     const fetchProfessionals = async () => {
       try {
-        const response = await axios.get('http://localhost:5000/api/users/professionals');
+        const response = await axios.get('https://skillserve-backend-d334.onrender.com/api/users/professionals');
         setProfessionals(response.data);
         setFilteredProfessionals(response.data);
         
@@ -123,7 +123,7 @@ function QuickHire() {
                 <div className="relative flex-shrink-0">
                   <div className="w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden bg-gray-100 shadow-md relative group-hover:scale-105 transition-transform duration-300">
                     {prof.profileImage ? (
-                      <img src={`http://localhost:5000${prof.profileImage}`} alt={prof.name} className="w-full h-full object-cover" />
+                      <img src={`https://skillserve-backend-d334.onrender.com${prof.profileImage}`} alt={prof.name} className="w-full h-full object-cover" />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-blue-100 to-indigo-100 text-blue-500 font-black text-4xl">
                         {prof.name.charAt(0).toUpperCase()}

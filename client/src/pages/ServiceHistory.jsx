@@ -23,7 +23,7 @@ function ServiceHistory() {
           headers: { Authorization: `Bearer ${token}` }
         };
 
-        const response = await axios.get('http://localhost:5000/api/requests/me', config);
+        const response = await axios.get('https://skillserve-backend-d334.onrender.com/api/requests/me', config);
         
         const completedServices = response.data
           .filter(req => req.status === 'completed')
@@ -118,7 +118,7 @@ function ServiceHistory() {
 
                     <div className="w-20 h-20 rounded-[1.2rem] overflow-hidden bg-white shadow-md shadow-blue-500/10 mb-4 relative group-hover:scale-105 transition-transform duration-300 rotate-[-2deg] group-hover:rotate-0 border-2 border-white ring-1 ring-slate-100">
                       {professional.profileImage ? (
-                        <img src={`http://localhost:5000${professional.profileImage}`} alt={professional.name} className="w-full h-full object-cover" />
+                        <img src={`https://skillserve-backend-d334.onrender.com${professional.profileImage}`} alt={professional.name} className="w-full h-full object-cover" />
                       ) : (
                         <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-indigo-50 to-blue-50 border border-white text-blue-500 font-black text-3xl shadow-inner">
                           {professional.name.charAt(0).toUpperCase()}
