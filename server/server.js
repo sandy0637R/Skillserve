@@ -16,7 +16,7 @@ app.use((req, res, next) => {
 
 // Middleware setup
 app.use(cors({
-  origin: ['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:5174', 'http://127.0.0.1:5174'],
+  origin: ['http://localhost:5173', 'https://skillserve-frontend-qtkl.onrender.com'],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
 }));
@@ -49,7 +49,7 @@ const { Server } = require('socket.io');
 
 const io = new Server(server, {
   cors: {
-    origin: ['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:5174', 'http://127.0.0.1:5174'],
+    origin: ['http://localhost:5173','https://skillserve-frontend-qtkl.onrender.com'],
     methods: ['GET', 'POST', 'OPTIONS'],
     credentials: true
   }
